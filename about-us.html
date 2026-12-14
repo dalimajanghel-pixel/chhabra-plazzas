@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      About Us
+    </title>
+    <style>
+        body {
+          font-family: Arial, Helvetica, sans-serif;
+          margin: 0;
+        }
+
+        html {
+          box-sizing: border-box;
+        }
+
+        *, *:before, *:after {
+          box-sizing: inherit;
+        }
+
+        .column {
+          float: left;
+          width: 100%;
+          margin-bottom: 16px;
+          padding: 0 8px;
+        }
+
+        .card {
+          box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+          margin: 8px;
+        }
+
+        .about-section {
+          padding: 50px;
+          text-align: center;
+          background-color: #474e5d;
+          color: white;
+        }
+
+        .container {
+          padding: 0 16px;
+        }
+
+        .container::after, .row::after {
+          content: "";
+          clear: both;
+          display: table;
+        }
+        
+
+        .title {
+          color: grey;
+        }
+
+        .button {
+          border: none;
+          outline: 0;
+          display:block;
+          padding: 10px;
+          color: #fff;
+          background-color: #000;
+          text-align: center;
+          cursor: pointer;
+          width: 100%;
+        }
+
+        .button:hover {
+          background-color: #555;
+        }
+
+        img {
+          width: 250px;
+          height: 300px;
+        }
+
+        h1{
+          font-size:50px;
+        }
+        h2{
+          font-size:24px;
+        }
+        p{
+          font-size:18px;
+          line-height:1.0;
+        }
+
+    </style>
+  </head>
+  <body>
+
+  <div class="about-section" style="position: relative;">
+   <a href="index.html" style="position: absolute; top: 15px; left: 15px; z-index: 10; display: inline-block; background-color: blue; color: white; padding: 8px 16px; text-decoration: none; border-radius: 5px; font-family: Arial, sans-serif; font-size: 14px;"> Back</a>
+    <h1>About Us</h1>
+    <h2>Director - Nitin Vicky Chhabra</h2>
+    <p>Chhabra Plaza Kawardha Since January 2013.</p>
+    <p>Copyright <space>&copy;<span> 2026</p>
+  </div>
+
+  <div class="row">
+    <div class="column">
+      <center>
+        <div class="card">
+          <img src="./images/vicky-reduced.jpg" alt="Nitin Vicky chhabra" style="border:3px solid #333; border-radius: 10px;">
+          <div class="container">
+            <h2>Nitin Vicky</h2>
+            <p class="title">Director</p>
+            <p>contact no-9301779330</p>
+          
+            <center style="margin-top: 20px;">
+              <a href="contact-us.html" style="display: inline-block; background-color: #333; color: white; padding: 10px 30px; text-decoration:none; border-radius: 5px; font-size: 16px;">contact</a>
+            </center>
+          </div>
+        </center>
+      </div>
+    </div>
+  </body>
+</html>
